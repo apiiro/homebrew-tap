@@ -1,22 +1,22 @@
 class ApiiroLatest < Formula
   desc "CLI tool for Apiiro security scanning and code risk analysis (latest channel)"
   homepage "https://github.com/apiiro/marketplace"
-  version "1.20.0"
+  version "1.21.0"
   license :cannot_represent
   conflicts_with "apiiro", because: "both install the `apiiro` binary"
 
   on_macos do
     on_arm do
-      url "https://github.com/apiiro/marketplace/releases/download/v1.20.0/apiiro-macos-arm64"
-      sha256 "6b9a6e89f92b629b88a07d70289ab1dd3df1e7a0628ee88176b07e74dee3a15d"
+      url "https://github.com/apiiro/marketplace/releases/download/v1.21.0/apiiro-macos-arm64"
+      sha256 "43baa6a776a320ef04163842ed5ed791ebc88791acefc23833792a37187172d8"
 
       def install
         bin.install "apiiro-macos-arm64" => "apiiro"
       end
     end
     on_intel do
-      url "https://github.com/apiiro/marketplace/releases/download/v1.20.0/apiiro-macos-x64"
-      sha256 "92e31761d4ce54bfd3514cbd32000ea390391d76bccb7ec4aa457d0270948caa"
+      url "https://github.com/apiiro/marketplace/releases/download/v1.21.0/apiiro-macos-x64"
+      sha256 "733354cf9be49caaf3e754b4a03b032d4dae64af64090b248e432878adac1477"
 
       def install
         bin.install "apiiro-macos-x64" => "apiiro"
@@ -26,16 +26,16 @@ class ApiiroLatest < Formula
 
   on_linux do
     on_intel do
-      url "https://github.com/apiiro/marketplace/releases/download/v1.20.0/apiiro-linux-x64"
-      sha256 "482af6ccb1ac36a5c9ae87659f8fe3752e1d028bf7a7784b350eaaaa88486c13"
+      url "https://github.com/apiiro/marketplace/releases/download/v1.21.0/apiiro-linux-x64"
+      sha256 "e6b8123bb20387ecb60b15b04b48844d2765d9153e9da9a96080dce5df44f3b1"
 
       def install
         bin.install "apiiro-linux-x64" => "apiiro"
       end
     end
     on_arm do
-      url "https://github.com/apiiro/marketplace/releases/download/v1.20.0/apiiro-linux-arm64"
-      sha256 "62ff5a9ccf5a731a17758329e97b5874e03f1ad0a957408b184f948f9a9a50a9"
+      url "https://github.com/apiiro/marketplace/releases/download/v1.21.0/apiiro-linux-arm64"
+      sha256 "9bbbe87ffc576d1d14921f4cd0a3758ae40ea1e70f3e73709f8ef7997b67fae1"
 
       def install
         bin.install "apiiro-linux-arm64" => "apiiro"
